@@ -1,0 +1,5 @@
+import std.math.math as m; // the std.* is reserved
+
+
+print m.pow(5, 2);	// 25
+print m.isqrt(25);	// 5

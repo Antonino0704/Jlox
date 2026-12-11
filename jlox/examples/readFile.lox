@@ -1,0 +1,9 @@
+var fl = fileLoader("simpleText.txt", "r");
+
+var string;
+
+while(string = fl.read()) {
+	print string;
+}
+
+fl.close();

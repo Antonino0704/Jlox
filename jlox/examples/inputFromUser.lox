@@ -1,0 +1,4 @@
+/*  Input from user */
+
+var text = printRead("insert text here: ");
+print text;

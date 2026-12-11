@@ -1,0 +1,10 @@
+/* array */
+
+var array = [1, 2, 3];
+
+for(var i = 0; i < array.len; i++) {
+	array[i] = i * i;
+}
+
+print array;
+print array[0];

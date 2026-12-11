@@ -1,0 +1,32 @@
+fun pow(x, n) {
+	if(n == 0) return 1;
+	
+	if(n < 0) {
+		return 1 / pow(x, -n);
+	}
+		
+	if(n % 2 == 0) {
+		var y = pow(x, n / 2);
+		return y * y;
+	} else {
+		return x * pow(x, n - 1);
+	}
+}
+
+fun isqrt(n) {
+	if(n < 0) return nil;
+	
+	var io = 0;
+	var hi = n;
+	var ris;
+	while(io <= hi) {
+		var m = (io + hi);
+		if(m * m <= n) {
+			ris = m;
+			io = m + 1;
+		} else {
+			hi = m - 1;
+		}
+	}
+	return ris;
+}
